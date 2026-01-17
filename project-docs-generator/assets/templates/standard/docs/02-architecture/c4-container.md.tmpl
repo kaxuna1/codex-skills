@@ -1,0 +1,24 @@
+# C4 — Containers (L2) — {{PROJECT_NAME}}
+
+**Last Updated:** {{LAST_UPDATED}}  
+**Status:** {{STATUS}}  
+**Owner:** {{OWNER}}
+
+---
+
+```mermaid
+flowchart TB
+  Client[Client/Channel] --> API[API Gateway / Frontend]
+  API --> Svc1[Service A]
+  API --> Svc2[Service B]
+  Svc1 --> DB1[(Database)]
+  Svc2 --> Bus[(Message Bus)]
+
+  %% TODO: Replace with your containers and data stores.
+```
+
+## Notes
+
+- Capture major runtime containers and how they communicate.
+- Link each container to its contracts under `specs/` (if used).
+

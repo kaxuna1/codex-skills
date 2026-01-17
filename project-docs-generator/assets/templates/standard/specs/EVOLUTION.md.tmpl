@@ -1,0 +1,18 @@
+# Contract Evolution Policy — {{PROJECT_NAME}}
+
+Define how contracts evolve without breaking consumers unexpectedly.
+
+## Principles
+
+- Prefer backward-compatible changes when possible.
+- When breaking changes are required:
+  - publish a new version (v2) alongside v1,
+  - keep a documented compatibility window,
+  - update consumers and deprecate v1 intentionally.
+
+## Versioning conventions
+
+- APIs: versioned base paths and/or explicit versioned schemas.
+- Events: versioned event types (e.g., `...v1`, `...v2`) and schema compatibility rules.
+- Files: versioned schema identifiers and package manifests.
+

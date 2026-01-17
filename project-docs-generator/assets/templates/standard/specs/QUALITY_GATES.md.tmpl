@@ -1,0 +1,37 @@
+# Specs Quality Gates — {{PROJECT_NAME}}
+
+Use these gates before merging changes under `specs/`.
+
+## 1) Non-negotiable gates
+
+### 1.1 Parse + schema validity
+
+- All YAML must parse.
+- OpenAPI specs must validate as OpenAPI 3.x.
+- AsyncAPI specs must validate as AsyncAPI 2.x.
+- JSON schemas must parse and validate (Draft 2020-12 recommended).
+
+Suggested local commands (tooling-agnostic):
+
+- YAML parse check:
+  - `ruby -e 'require \"yaml\"; Dir[\"specs/**/*.y{a,}ml\"].each { |f| YAML.load_file(f); puts \"OK #{f}\" }'`
+- JSON parse check:
+  - `find specs/files -type f -name '*.json' -print0 | xargs -0 -I{} python3 -m json.tool {} > /dev/null`
+
+### 1.2 Compatibility discipline
+
+- Breaking changes require an explicit version bump and consumer migration plan.
+- Use a diff tool for contract changes (OpenAPI/AsyncAPI) where possible.
+
+### 1.3 Security + data protection
+
+- Authentication and authorization are explicit in the spec.
+- Avoid placing raw secrets/PII in examples or event payloads unless required.
+
+## 2) Review checklist
+
+- Stable identifiers (`operationId`, event `type`) exist and are used in docs/backlog items.
+- Idempotency is defined for state-changing operations.
+- Error model is explicit and consistent.
+- Ordering/keying strategy is defined for event streams.
+

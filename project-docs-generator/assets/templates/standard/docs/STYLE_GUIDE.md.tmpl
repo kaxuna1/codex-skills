@@ -1,0 +1,54 @@
+# Documentation Style Guide — {{PROJECT_NAME}}
+
+**Last Updated:** {{LAST_UPDATED}}  
+**Owner:** {{OWNER}}
+
+---
+
+## 1. Writing style
+
+- Prefer short, direct sentences.
+- Use active voice.
+- Use consistent terminology (module names, event names, API names).
+- Avoid marketing language; optimize for accuracy and testability.
+
+## 2. Requirement keywords (normative language)
+
+- **SHALL**: mandatory requirement.
+- **SHOULD**: recommended practice (deviations require justification).
+- **MAY**: optional behavior.
+
+## 3. Recommended structure (for large specs)
+
+1. Overview / purpose
+2. Scope and assumptions
+3. Functional requirements
+4. Non-functional requirements
+5. Data model and invariants
+6. Contracts (APIs/events/files)
+7. Failure modes and compensating actions
+8. Operations and observability
+9. Risks and open questions
+10. References and document control
+
+## 4. Links
+
+- Use relative links inside the repo.
+- Prefer linking to canonical docs/specs instead of duplicating content.
+
+## 5. Diagrams
+
+- Prefer Mermaid diagrams that diff well.
+- Keep diagrams close to the docs they support.
+- Include a short caption: what the diagram shows and what decision it supports.
+
+## 6. Quality bar (checklist)
+
+Before marking a document “Approved”:
+
+- [ ] Requirements are testable and unambiguous.
+- [ ] Failure modes and compensations are described.
+- [ ] Security/privacy expectations are explicit (no secrets/PII leaks).
+- [ ] Operational readiness is addressed (metrics, alerts, runbooks).
+- [ ] All links work.
+

@@ -1,0 +1,25 @@
+# Cross-Cutting Standards (Applies to All Modules)
+
+These standards apply across all modules/services in {{PROJECT_NAME}}.
+
+## 1. Correctness and safety
+
+- Idempotency: state-changing operations SHALL be safe against retries/duplicates.
+- Atomicity: local state changes and outbound events SHOULD use an outbox pattern (or equivalent).
+- Immutability: do not mutate immutable facts; correct via reversals/adjustments where applicable.
+
+## 2. Security and privacy
+
+- AuthN/Z is explicit and least privilege is enforced.
+- Sensitive data is minimized and protected; logs and traces do not leak secrets/PII.
+
+## 3. Observability
+
+- Correlation IDs are propagated end-to-end.
+- Metrics/alerts/runbooks exist for critical flows.
+
+## 4. Contracts and versioning
+
+- Contracts are versioned and reviewed like code.
+- Breaking changes require an explicit migration plan and compatibility window.
+

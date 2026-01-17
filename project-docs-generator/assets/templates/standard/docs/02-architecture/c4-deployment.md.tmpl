@@ -1,0 +1,26 @@
+# C4 — Deployment View — {{PROJECT_NAME}}
+
+**Last Updated:** {{LAST_UPDATED}}  
+**Status:** {{STATUS}}  
+**Owner:** {{OWNER}}
+
+---
+
+```mermaid
+flowchart TB
+  subgraph Prod[Production]
+    Lb[Load Balancer] --> K8s[Kubernetes/Runtime]
+    K8s --> Db[(DB Cluster)]
+    K8s --> Obs[(Observability Stack)]
+  end
+
+  subgraph DR[Disaster Recovery]
+    K8sDr[Kubernetes/Runtime (DR)] --> DbDr[(DB (DR))]
+  end
+```
+
+## Notes
+
+- Define RTO/RPO targets and how DR is tested.
+- Identify managed services vs self-hosted components.
+

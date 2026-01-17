@@ -1,0 +1,18 @@
+# Contracts & Schemas (Specs) — {{PROJECT_NAME}}
+
+This folder contains versioned integration contracts for the project.
+
+## Structure
+
+- `specs/openapi/` — synchronous APIs (OpenAPI)
+- `specs/asyncapi/` — asynchronous APIs / event streams (AsyncAPI)
+- `specs/files/` — file/batch interfaces (JSON Schema + format rules)
+
+## Quality bar
+
+- Contracts are versioned and reviewed like code.
+- Breaking changes require:
+  - explicit consumer impact analysis,
+  - a migration plan and compatibility window,
+  - updated docs/backlog items where relevant.
+

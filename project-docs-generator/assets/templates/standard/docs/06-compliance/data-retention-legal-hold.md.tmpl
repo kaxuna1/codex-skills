@@ -1,0 +1,32 @@
+# Data Retention and Legal Hold Policy — {{PROJECT_NAME}}
+
+**Last Updated:** {{LAST_UPDATED}}  
+**Status:** {{STATUS}}  
+**Owner:** {{OWNER}}
+
+---
+
+## 1. Purpose
+
+Define the canonical retention schedule and how legal hold prevents deletion.
+
+## 2. Principles
+
+- Retention periods SHALL be grounded in legal/regulatory obligations and documented as such.
+- Legal hold SHALL override deletion/anonymization.
+- Evidence of retention compliance SHALL be demonstrable (reports, logs, hold register).
+
+## 3. Retention classes (example structure)
+
+| Class ID | Data class | Retention | Retention start | Disposition | Notes |
+|---|---|---:|---|---|---|
+| RET-AUD-001 | Audit logs | [TBD] | event time | archive → delete | tamper-evident |
+| RET-DATA-001 | Core domain data | [TBD] | [TBD] | archive → delete | |
+
+## 4. Legal hold register (required fields)
+
+- case ID
+- scope (entity IDs, date range, systems)
+- reason and approver
+- start/review/release dates
+

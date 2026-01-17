@@ -1,0 +1,56 @@
+# AI Code Agent Guide — {{PROJECT_NAME}}
+
+**Last Updated:** {{LAST_UPDATED}}  
+**Status:** {{STATUS}}  
+**Owner:** {{OWNER}}
+
+---
+
+## 1. Purpose
+
+This guide defines how an AI Code agent should execute development for this repository.
+
+## 2. Entry points
+
+- Implementation plan: `docs/00-ai-agent-implementation-plan.md`
+- Sprint plan: `epics/sprints/README.md`
+- Specs index: `specs/README.md`
+- Module specs: `docs/03-modules/README.md`
+
+## 3. Tech stack and platforms
+
+Fill these based on project decisions:
+
+- Backend runtime/framework/language: TODO
+- Database and ORM: TODO
+- Eventing and cache: TODO
+- Auth/identity: TODO
+- IaC: TODO
+- Web frontend: TODO
+- Mobile: TODO
+- Testing stack: TODO
+
+## 4. Architecture and design patterns
+
+- Modular boundaries aligned to `docs/03-modules/`.
+- Contract-first APIs (OpenAPI/AsyncAPI).
+- Outbox pattern for events; idempotent consumers.
+- RBAC and tenant isolation enforced via auth context.
+
+## 5. Operating rules
+
+- Do not change scope without approval.
+- Implement acceptance criteria from story files.
+- Update docs/specs when behavior changes.
+- Run link checks before completion.
+
+## 6. Sprint done checklist
+
+- [ ] Sprint backlog reviewed and scoped.
+- [ ] Engineering stories complete.
+- [ ] UI/UX stories complete.
+- [ ] Specs updated (if changed).
+- [ ] Runbooks updated (if applicable).
+- [ ] Tests passing.
+- [ ] Link check passed.
+- [ ] Summary written with risks.

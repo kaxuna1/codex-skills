@@ -1,0 +1,37 @@
+# Integration Architecture — {{PROJECT_NAME}}
+
+**Last Updated:** {{LAST_UPDATED}}  
+**Status:** {{STATUS}}  
+**Owner:** {{OWNER}}
+
+---
+
+## 1. Purpose
+
+Describe integration patterns and the contract approach used across the system.
+
+## 2. Integration patterns
+
+### 2.1 Synchronous APIs
+
+- Protocol: REST/GraphQL/gRPC
+- Auth: [TBD]
+- Error model: Problem Details (recommended) or alternative
+
+### 2.2 Asynchronous events
+
+- Broker/stream: [TBD]
+- Delivery: at-least-once vs exactly-once (document the real behavior)
+- Idempotency: consumers MUST be safe for duplicates and replays
+
+### 2.3 File/batch interfaces
+
+- Format rules: schemas + manifests + hashing
+- Cutoffs and schedules: [TBD]
+
+## 3. Contract governance
+
+- Versioning discipline: [TBD]
+- Breaking changes: migration plan + compatibility window
+- Quality gates: validate specs and keep examples/golden payloads where possible
+

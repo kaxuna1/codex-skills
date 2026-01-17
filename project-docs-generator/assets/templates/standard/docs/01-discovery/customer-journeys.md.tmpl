@@ -1,0 +1,48 @@
+# Customer Journeys — {{PROJECT_NAME}}
+
+**Last Updated:** {{LAST_UPDATED}}  
+**Status:** {{STATUS}}  
+**Owner:** {{OWNER}}
+
+---
+
+## 1. Purpose
+
+Define end-to-end journeys for key user groups. These journeys drive UI/UX planning and confirm that platform flows match the documented architecture and contracts.
+
+## 2. Personas
+
+- Client integration team (product, engineering, compliance)
+- Client admin operations (reviewers, compliance)
+- End user (verification subject)
+
+## 3. Journey: Client company integration
+
+| Stage | Actor | Touchpoints | Key outputs | Success criteria |
+|---|---|---|---|---|
+| Discovery | Client PM + Compliance | Docs, sales | Requirements | Scope aligned |
+| Sandbox setup | Client engineer | API keys, SDK docs | Credentials | First API call succeeds |
+| Webhook setup | Client engineer | Webhook UI/API | Endpoint + secret | Webhook verified |
+| Go-live | Client ops | Production keys | Live integration | Successful verification |
+
+## 4. Journey: Client admin operations
+
+| Stage | Actor | Touchpoints | Key outputs | Success criteria |
+|---|---|---|---|---|
+| Daily monitoring | Admin | Dashboard | KPIs | KPIs within targets |
+| Manual review | Reviewer | Case detail | Decision | Auditable decision |
+| Evidence export | Compliance | Export UI | Evidence package | Audit-ready export |
+
+## 5. Journey: End-user verification flow
+
+| Stage | Actor | Touchpoints | Key outputs | Success criteria |
+|---|---|---|---|---|
+| Invitation | End user | Email/SMS/app | Session start | Link valid |
+| Consent | End user | SDK screen | Consent record | Consent captured |
+| Capture | End user | SDK capture | Artifacts | Quality checks pass |
+| Decision | System | Status + webhook | Decision | Reason codes recorded |
+
+## 6. References
+
+- `screen-inventory.md`
+- `ui-ux-user-stories.md`

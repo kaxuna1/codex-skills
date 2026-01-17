@@ -1,0 +1,24 @@
+# Implementation Strategy — {{PROJECT_NAME}}
+
+**Last Updated:** {{LAST_UPDATED}}  
+**Status:** {{STATUS}}  
+**Owner:** {{OWNER}}
+
+---
+
+## 1. Purpose
+
+Define implementation rules that keep delivery safe and consistent.
+
+## 2. Non-negotiables (recommended)
+
+- Contracts-first: integration surfaces are versioned and reviewed like code.
+- Idempotency-first: state-changing operations are safe against retries and duplicates.
+- Evidence-first: critical actions are attributable and exportable (audit logs, status history, runbooks).
+- Security by default: least privilege, secrets management, encryption, safe telemetry.
+- Operability: metrics/alerts/runbooks exist for critical flows.
+
+## 3. Delivery sequencing
+
+Define thin vertical slices that deliver an end-to-end “walking skeleton” early.
+

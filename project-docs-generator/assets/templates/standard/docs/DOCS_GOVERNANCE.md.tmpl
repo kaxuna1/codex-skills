@@ -1,0 +1,89 @@
+# Documentation Governance — {{PROJECT_NAME}}
+
+**Document Version:** 1.0  
+**Last Updated:** {{LAST_UPDATED}}  
+**Status:** {{STATUS}}  
+**Owner:** {{OWNER}}
+
+---
+
+## 1. Purpose and scope
+
+This document defines how project documentation is created, reviewed, approved, and maintained.
+
+This governance applies to:
+
+- architecture docs and ADRs (`docs/02-architecture/`)
+- module/service specifications (`docs/03-modules/`)
+- infrastructure/environment docs (`docs/04-infrastructure/`)
+- operational runbooks (`docs/07-operations/`) (if used)
+- compliance documentation (`docs/06-compliance/`) (if used)
+- delivery backlog (epics and stories) (`epics/`) (if used)
+- versioned contracts (`specs/`) (if used)
+
+---
+
+## 2. Principles
+
+- **Docs as code:** documentation changes are reviewed like code changes.
+- **Single source of truth:** avoid duplication; link instead.
+- **Precision over prose:** ambiguous requirements are treated as defects.
+- **Security by default:** never include secrets/credentials/production identifiers.
+
+---
+
+## 3. Document statuses
+
+| Status | Meaning | Allowed use |
+|---|---|---|
+| Draft | Under development; may be incomplete | Internal working reference |
+| Proposed | Ready for review/decision | Formal review by owners |
+| Approved | Accepted as baseline | Implementation and audit reference |
+| Deprecated | No longer recommended | Must point to replacement |
+| Archived | Historical record | Read-only |
+
+---
+
+## 4. Required “document control” metadata
+
+For baseline documents (architecture, module specs, runbooks, compliance), include:
+
+- Owner (role/team)
+- Status
+- Last updated date
+- Review cadence
+
+---
+
+## 5. Roles and approval gates (minimum)
+
+| Change category | Minimum approvers |
+|---|---|
+| Security model / auth changes | Security owner + architecture |
+| Data model changes with broad impact | Architecture + affected module owners |
+| Contract breaking changes (APIs/events) | Architecture + all impacted consumers |
+| Production operational procedures | Operations owner + relevant module owner |
+| Compliance policy changes (if applicable) | Compliance/Legal + security |
+
+---
+
+## 6. Review cadence
+
+| Document type | Review cadence | Triggered review |
+|---|---|---|
+| ADRs | Per decision | New ADR or status change |
+| Architecture docs | Monthly | Any integration boundary change |
+| Module/service specs | Monthly (during build) | Contract or NFR change |
+| Runbooks | Quarterly | Any incident/postmortem |
+| Compliance docs | Quarterly | New guidance/audit finding |
+
+---
+
+## 7. Change workflow
+
+1. Open an issue (or a PR for small changes).
+2. Make a small, scoped change.
+3. Update cross-references (indexes, traceability, runbooks) if needed.
+4. Obtain approvals per gates.
+5. Validate links and (if applicable) contract quality gates.
+
